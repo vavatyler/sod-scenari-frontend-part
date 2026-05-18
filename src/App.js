@@ -1,25 +1,49 @@
-import logo from './logo.svg';
-import './App.css';
+import RouteForm from "./RouteForm";
+import BusForm from "./BusForm";
+import PassengerForm from "./PassengerForm";
+import BookingForm from "./BookingForm";
+import PaymentForm from "./PaymentForm";
+import Ticket from "./Ticket";
+import Report from "./Report";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+function App(){
+
+return(
+
+<div>
+
+<h1>BUS TICKET BOOKING SYSTEM</h1>
+
+<RouteForm/>
+
+<hr/>
+
+<BusForm/>
+
+<hr/>
+
+<PassengerForm/>
+
+<hr/>
+
+<BookingForm/>
+
+<hr/>
+
+<PaymentForm/>
+
+<hr/>
+
+<Ticket/>
+
+<hr/>
+
+<Report/>
+
+</div>
+
+);
+
 }
 
 export default App;
